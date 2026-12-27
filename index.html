@@ -265,3 +265,4 @@ home();
 <div id="ld"><b>⚽</b><p>جاري التحميل...</p><i></i></div>
 <style>#ld{position:fixed;inset:0;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#070a12;color:#fff;font:800 18px Cairo,sans-serif}#ld b{font-size:80px;animation:sp 1s linear infinite}#ld i{width:200px;height:6px;border-radius:6px;background:linear-gradient(90deg,#2ee6a6,#b7ff4a);animation:fl 2s forwards}@keyframes sp{to{transform:rotate(360deg)}}@keyframes fl{from{width:0}}</style>
 <script>setTimeout(()=>document.getElementById('ld').remove(),2000)</script>
+<script>let CT=15;(0,eval)(ask.toString().replace('level===3?10:15','CT'));const go0=start;start=p=>{if(net){CT=15;return go0(p)}m.innerHTML='';el('h2','','⏱️ اختار وقت السؤال');[10,15,20,25,30].forEach(s=>el('button','',s+' ثانية',()=>{CT=s;go0(p)}))};</script>
